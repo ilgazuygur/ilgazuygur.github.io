@@ -35,7 +35,7 @@ Then open http://localhost:8000.
 
 | Class | Site |
 |---|---|
-| Advanced AI Concepts | https://ilgazuygur.github.io/AdvanceAI/ |
+| Advanced AI Concepts | https://ilgazuygur.github.io/Advanced-AI/ |
 | Digital Fabrication | https://ilgazuygur.github.io/Digital-Fabrication/ |
 | AP Computer Science A | https://ilgazuygur.github.io/CSA/ |
 
