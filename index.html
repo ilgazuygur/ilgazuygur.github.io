@@ -4,157 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ilgaz Uygur</title>
-  <meta name="description" content="Ilgaz Uygur, 12th grade student at Hisar School in Istanbul. Software, robots and security projects.">
+  <meta name="description" content="Ilgaz Uygur, 12th grade student at Hisar School in Istanbul.">
   <meta property="og:title" content="Ilgaz Uygur">
-  <meta property="og:description" content="Software, robots and security projects by a 12th grade student at Hisar School, Istanbul.">
+  <meta property="og:description" content="12th grade student at Hisar School in Istanbul.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ilgazuygur.github.io/">
   <meta property="og:image" content="https://ilgazuygur.github.io/assets/preview.jpg">
-  <meta name="theme-color" content="#14544e">
+  <meta name="theme-color" content="#23413c">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#projects">Skip to projects</a>
-
-  <section class="field" id="field" aria-label="Introduction">
-    <canvas id="mat" aria-hidden="true"></canvas>
-    <nav class="nav" aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="https://github.com/ilgazuygur">GitHub</a>
-    </nav>
-    <div class="intro" id="intro">
-      <h1>Ilgaz Uygur</h1>
-      <p>I'm a 12th grade student at Hisar School in Istanbul. I write software, build robots and teach cybersecurity to other students.</p>
-    </div>
-    <div class="panel">
-      <p class="caption">This robot is driving itself with the same neural network that drives our real one. Click the mat to put a box in its way.</p>
-      <p class="readout" id="readout" aria-hidden="true"></p>
-      <div class="controls">
-        <button type="button" id="add">Drop a box</button>
-        <button type="button" id="clear">Clear boxes</button>
-        <button type="button" id="pause">Pause</button>
-      </div>
-    </div>
-  </section>
-
   <main>
-    <section class="wrap" id="projects">
-      <h2>Projects</h2>
-
-      <article class="project lead">
-        <h3>Duckietown robot</h3>
-        <div>
-          <p>A car that finds its way around obstacles with three distance sensors and no camera. It makes no decisions itself. A separate server reads its sensors, runs the trained model and sends back a drive command 20 times a second.</p>
-          <p>I built it with Doruk Ersoy for our Advanced AI Concepts class. The robot at the top of this page runs the final model in a simplified copy of our simulator.</p>
-          <p class="tech">Python, PPO, Raspberry Pi 4, UDP, C simulator</p>
-          <p class="links"><a href="https://github.com/ilgazuygur/Advanced-AI/tree/main/Duckietown">Code and documentation</a></p>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>WebDesktopSocket</h3>
-        <div>
-          <p>An AI chat app where the browser talks to a desktop app over a raw WebSocket. The desktop app makes the AI requests, which means the API key never reaches the browser.</p>
-          <p class="tech">C#, ASP.NET Core, Avalonia, MySQL</p>
-          <p class="links"><a href="https://github.com/ilgazuygur/WebDesktopSocket">Code</a></p>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>ECommerceStore</h3>
-        <div>
-          <p>A complete online store with accounts, a cart, a test checkout, PDF invoices, an admin area and a shopping assistant that searches the catalogue. It runs locally with no paid services.</p>
-          <p class="tech">C#, ASP.NET Core MVC, SQLite</p>
-          <p class="links"><a href="https://github.com/ilgazuygur/ECommerceStore">Code</a></p>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>CryptoChat</h3>
-        <div>
-          <p>A desktop chat between two computers. Messages are encrypted before they're sent, and the saved history stays encrypted on disk. I added the encryption while my club was studying man-in-the-middle attacks.</p>
-          <p class="tech">Java, JavaFX, AES, sockets, SQLite</p>
-          <p class="links"><a href="https://github.com/ilgazuygur/EncryptedChatting">Code</a></p>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>Frozen lake agent</h3>
-        <div>
-          <p>An agent that learns to cross a slippery lake by trial and error. Moving at random it reached the goal in 1 of 100 tries. After 5,000 training episodes it reached it in 72.</p>
-          <p class="tech">Python, Gymnasium, Q-learning</p>
-          <p class="links"><a href="https://ilgazuygur.github.io/Advanced-AI/projects.html">Report</a> <a href="https://github.com/ilgazuygur/Advanced-AI/tree/main/FrozenLake">Code</a></p>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>Snake</h3>
-        <div>
-          <p>The classic game, with keyboard controls, collision checks and a score.</p>
-          <p class="tech">Java, JavaFX</p>
-          <p class="links"><a href="https://github.com/ilgazuygur/SnakeGame">Code</a></p>
-        </div>
-      </article>
-    </section>
-
-    <section class="bench">
-      <div class="wrap">
-        <h2>Off the screen</h2>
-        <p class="sub">Three things I designed and made in Digital Fabrication. <a href="https://ilgazuygur.github.io/Digital-Fabrication/bootcamp.html">See how I made them</a></p>
-        <div class="photos">
-          <figure>
-            <img src="assets/robot-kit.jpg" width="900" height="1125" loading="lazy" alt="A flat-pack wooden robot figure standing on a green cutting mat">
-            <figcaption>Laser cut robot that slots together</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/box.jpg" width="900" height="1125" loading="lazy" alt="A red 3D printed box with magnets in two corners">
-            <figcaption>3D printed box with magnetic sides</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/pcb.jpg" width="900" height="1125" loading="lazy" alt="A milled copper circuit board on a green cutting mat">
-            <figcaption>My first circuit board, milled from copper</figcaption>
-          </figure>
-        </div>
+    <header class="hello">
+      <div class="words">
+        <h1>Hi, I'm Ilgaz.</h1>
+        <p>I'm a 12th grade student at Hisar School in Istanbul. I love coding, and new technology has excited me since I was a kid.</p>
+        <p class="links">
+          <a class="button" href="https://github.com/ilgazuygur">GitHub</a>
+          <a class="button plain" href="mailto:ilgaz.uygur@hisarschool.k12.tr">Email me</a>
+        </p>
       </div>
-    </section>
+      <img src="assets/ilgaz.jpg" width="1200" height="1168" alt="Ilgaz at a desk in the school lab, cleaning a milling machine with a small brush">
+    </header>
 
-    <section class="wrap" id="about">
-      <h2>About</h2>
-      <div class="about">
-        <div>
-          <h3>What I do at school</h3>
-          <p>I lead the scouting team of FRC Team 6431, Hisar Robotics, and built the website our scouts use to record matches.</p>
-          <p>I run the Cybersecurity Club, where I write the lessons myself. We work on cryptography and capture the flag challenges.</p>
-          <p>I co-founded Bir Tahta Bir Gelecek, which teaches chess at public schools, and built a chess engine for the students to play against.</p>
-        </div>
-        <div>
-          <h3>What I work with</h3>
-          <p>Python, Java, C# and Swift. Raspberry Pi and ESP32 boards. Onshape and KiCad when a project needs a body.</p>
-          <h3>Class sites</h3>
-          <ul>
-            <li><a href="https://ilgazuygur.github.io/Advanced-AI/">Advanced AI Concepts</a>, 12th grade</li>
-            <li><a href="https://ilgazuygur.github.io/Digital-Fabrication/">Digital Fabrication</a>, 12th grade</li>
-            <li><a href="https://ilgazuygur.github.io/Digital-Fabrication/fab-academy/">Fab Academy</a>, week by week</li>
-            <li><a href="https://ilgazuygur.github.io/CSA/">AP Computer Science A</a>, 11th grade</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <div class="about">
+      <section>
+        <h2>At school</h2>
+        <p>I run the Cybersecurity Club and prepare its lessons. I also lead the scouting team of Hisar Robotics, our FRC team.</p>
+        <p>This year I'm taking Advanced AI Concepts and Digital Fabrication, and I've started Fab Academy.</p>
+      </section>
+      <section>
+        <h2>After school</h2>
+        <p>I play basketball, go bowling and meet my friends for halısaha, which is football on a small pitch.</p>
+        <p>I also play the guitar and listen to a lot of Linkin Park.</p>
+      </section>
+    </div>
+
+    <nav class="classes" aria-label="Class websites">
+      <h2>My class websites</h2>
+      <ul>
+        <li><a href="https://ilgazuygur.github.io/Advanced-AI/"><span>Advanced AI Concepts</span><small>12th grade</small></a></li>
+        <li><a href="https://ilgazuygur.github.io/Digital-Fabrication/"><span>Digital Fabrication</span><small>12th grade</small></a></li>
+        <li><a href="https://ilgazuygur.github.io/Digital-Fabrication/fab-academy/"><span>Fab Academy</span><small>Week by week</small></a></li>
+        <li><a href="https://ilgazuygur.github.io/CSA/"><span>AP Computer Science A</span><small>11th grade</small></a></li>
+      </ul>
+    </nav>
   </main>
 
-  <footer id="contact">
-    <div class="wrap">
-      <h2>Say hello</h2>
-      <p><a href="mailto:ilgaz.uygur@hisarschool.k12.tr">ilgaz.uygur@hisarschool.k12.tr</a></p>
-      <p><a href="https://github.com/ilgazuygur">github.com/ilgazuygur</a></p>
-    </div>
+  <footer>
+    <p>Ilgaz Uygur</p>
+    <p><a href="https://github.com/ilgazuygur">github.com/ilgazuygur</a></p>
+    <p><a href="mailto:ilgaz.uygur@hisarschool.k12.tr">ilgaz.uygur@hisarschool.k12.tr</a></p>
   </footer>
-
-  <script src="policy.js"></script>
-  <script src="field.js"></script>
 </body>
 </html>
