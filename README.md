@@ -37,6 +37,7 @@ Then open http://localhost:8000.
 |---|---|
 | Advanced AI Concepts | https://ilgazuygur.github.io/Advanced-AI/ |
 | Digital Fabrication | https://ilgazuygur.github.io/Digital-Fabrication/ |
+| Fab Academy | https://ilgazuygur.github.io/Digital-Fabrication/fab-academy/ |
 | AP Computer Science A | https://ilgazuygur.github.io/CSA/ |
 
 ## Credits
