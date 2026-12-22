@@ -20,7 +20,7 @@ My personal website: a short introduction and links to my class websites.
 | `index.html` | The page |
 | `style.css` | Colors, type and layout |
 | `404.html` | Sends old AP CSA links to their new address |
-| `assets/` | Photo, icon and the Archivo font |
+| `assets/` | Icon, link preview and the Archivo font |
 
 It's plain HTML and CSS, served by GitHub Pages.
 
