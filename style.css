@@ -1,0 +1,127 @@
+@font-face {
+  font-family: Archivo;
+  src: url(assets/archivo-ext.woff2) format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F;
+}
+@font-face {
+  font-family: Archivo;
+  src: url(assets/archivo.woff2) format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122;
+}
+:root {
+  --mat: #14544e;
+  --mat-deep: #0e3f3b;
+  --mat-line: #7fc4b4;
+  --motor: #ffc629;
+  --ink: #12302d;
+  --quiet: #4d6663;
+  --rule: #c9d8d4;
+  --page: #ffffff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 Archivo, system-ui, sans-serif;
+}
+p { margin: 0 0 1rem; max-width: 62ch; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--motor); outline-offset: 3px; }
+main :focus-visible { outline-color: var(--mat); }
+.skip { position: absolute; left: -999px; z-index: 5; background: var(--motor); color: var(--ink); padding: .75rem 1rem; }
+.skip:focus { left: 1rem; top: 1rem; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3rem); }
+
+.field {
+  position: relative;
+  min-height: max(640px, 100svh);
+  background: var(--mat);
+  color: #fff;
+  overflow: hidden;
+}
+#mat { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: manipulation; }
+.nav { position: absolute; z-index: 2; top: 0; right: 0; left: 0; display: flex; justify-content: flex-end; gap: 1.75rem; padding: 0 clamp(1.25rem, 4vw, 3rem); height: 56px; align-items: center; background: var(--mat-deep); }
+.nav a { text-decoration: none; font-weight: 550; padding: .5rem 0; }
+.nav a:hover { text-decoration: underline; }
+.intro { position: absolute; left: clamp(130px, 13vw, 210px); top: calc(56px + 20%); width: min(620px, 50vw); pointer-events: none; }
+h1 {
+  margin: 0 0 1.4rem;
+  font-size: clamp(3.4rem, 8.2vw, 7.4rem);
+  line-height: 1;
+  font-weight: 800;
+  font-stretch: 112%;
+  letter-spacing: -.035em;
+}
+.intro p { font-size: clamp(1.1rem, 1.55vw, 1.4rem); line-height: 1.45; margin: 0; max-width: 34ch; }
+.panel { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; background: var(--mat-deep); display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 1rem 2.5rem; align-items: center; padding: .9rem clamp(1.25rem, 4vw, 3rem); }
+.panel p { margin: 0; }
+.caption { font-size: 1rem; line-height: 1.4; }
+.readout { font-size: .95rem; font-variant-numeric: tabular-nums; color: #cfeae2; width: 21.5rem; white-space: nowrap; }
+.controls { display: flex; gap: .5rem; }
+button { font: 600 .95rem/1 Archivo, system-ui, sans-serif; color: #fff; background: transparent; border: 1.5px solid var(--mat-line); border-radius: 3px; padding: .8rem .95rem; min-height: 44px; cursor: pointer; white-space: nowrap; }
+button:hover { background: var(--mat); }
+#add { background: var(--motor); border-color: var(--motor); color: var(--ink); }
+#add:hover { background: #ffd65f; }
+#pause { min-width: 5.2rem; }
+
+h2 { font-size: clamp(2.2rem, 4.6vw, 3.7rem); line-height: 1; font-weight: 800; font-stretch: 112%; letter-spacing: -.03em; margin: 0; }
+h3 { margin: 0; font-size: clamp(1.45rem, 2.3vw, 1.95rem); line-height: 1.12; font-weight: 700; font-stretch: 106%; letter-spacing: -.015em; }
+#projects { padding-top: clamp(4.5rem, 9vw, 8rem); padding-bottom: clamp(4rem, 8vw, 7rem); }
+#projects h2 { margin-bottom: 2.75rem; }
+.project { display: grid; grid-template-columns: 5fr 7fr; gap: 1rem 3rem; padding: 2rem 0 1.4rem; border-top: 1px solid var(--rule); }
+.project.lead { border-top: 6px solid var(--motor); padding: 2.25rem 0 2.5rem; }
+.lead h3 { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 800; line-height: 1; }
+.lead p:first-child { font-size: 1.3rem; line-height: 1.5; }
+.project .tech { color: var(--quiet); margin-bottom: .4rem; }
+.links { display: flex; gap: 1.5rem; }
+.links a { font-weight: 650; padding: .35rem 0; }
+
+.bench { background: var(--mat); color: #fff; padding: clamp(4rem, 8vw, 7rem) 0; }
+.sub { margin: 1rem 0 2.5rem; font-size: 1.2rem; }
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 3px; }
+figcaption { padding-top: .75rem; }
+
+#about { padding-top: clamp(4rem, 8vw, 7rem); padding-bottom: clamp(4rem, 8vw, 7rem); scroll-margin-top: 0; }
+.about { display: grid; grid-template-columns: 7fr 5fr; gap: 2.5rem 4.5rem; margin-top: 2.5rem; }
+.about h3 { font-size: 1.35rem; margin-bottom: .9rem; }
+.about p + h3 { margin-top: 2rem; }
+.about ul { list-style: none; margin: 0; padding: 0; }
+.about li { padding: .35rem 0; }
+
+footer { background: var(--motor); color: var(--ink); padding: clamp(3rem, 6vw, 5rem) 0; }
+footer h2 { margin-bottom: 1.25rem; }
+footer p { margin: 0; font-size: clamp(1.1rem, 2.2vw, 1.5rem); font-weight: 550; overflow-wrap: anywhere; }
+footer a { display: inline-block; padding: .35rem 0; }
+footer :focus-visible { outline-color: var(--ink); }
+
+@media (max-width: 1100px) {
+  .panel { grid-template-columns: 1fr auto; }
+  .readout { grid-row: 2; }
+  .controls { grid-row: 1 / span 2; grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .nav { justify-content: space-between; gap: .75rem; }
+  .field { min-height: max(760px, 100svh); }
+  .intro { left: 1.25rem; right: 1.25rem; width: auto; top: 84px; }
+  h1 { font-size: clamp(3rem, 16.5vw, 5rem); }
+  .intro p { font-size: 1.1rem; max-width: 38ch; }
+  .panel { grid-template-columns: 1fr; gap: .7rem; }
+  .readout { width: auto; font-size: .875rem; }
+  .controls, .readout { grid-row: auto; grid-column: 1; }
+  .controls button { flex: 1; padding-inline: .5rem; }
+  .project, .about { grid-template-columns: 1fr; }
+  .photos { grid-template-columns: 1fr; }
+  .photos img { aspect-ratio: 1; object-fit: cover; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

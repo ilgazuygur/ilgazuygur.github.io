@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Ilgaz Uygur</title>
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    const moved = ["/projects.html", "/projects2.html", "/projects3.html", "/big-ideas.html", "/documentation.html"];
+    if (moved.includes(location.pathname))
+    {
+      location.replace("/CSA" + location.pathname + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <main class="wrap" style="padding-top: 18vh">
+    <h2>This page isn't here</h2>
+    <p style="margin-top: 1.5rem">My AP Computer Science A pages moved to <a href="/CSA/">their own site</a>. Everything else starts from <a href="/">the home page</a>.</p>
+  </main>
+</body>
+</html>
